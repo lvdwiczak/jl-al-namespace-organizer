@@ -39,15 +39,15 @@
       },
       {
         "command": "jlAlNamespaceOrganizer.previewOrganization",
-        "title": "JL: Preview AL namespace organization"
+        "title": "JL AL: Preview namespace organization"
       },
       {
         "command": "jlAlNamespaceOrganizer.organizeCurrentFile",
-        "title": "JL: Organize current AL file"
+        "title": "JL AL: Organize current file"
       },
       {
         "command": "jlAlNamespaceOrganizer.addNamespace",
-        "title": "JL: Add namespace to current AL file"
+        "title": "JL AL: Add namespace to current file"
       },
       {
         "command": "jlAlNamespaceOrganizer.checkConsistency",

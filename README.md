@@ -20,9 +20,9 @@ code --install-extension JakubLudwiczak.jl-al-namespace-organizer
 | Command | Description |
 |---------|-------------|
 | **JL AL: Organize files** | Scan and organize every `.al` file in the workspace |
-| **JL: Organize current AL file** | Organize the active editor's `.al` file |
-| **JL: Add namespace to current AL file** | Derive a namespace from the folder path and insert it |
-| **JL: Preview AL namespace organization** | Dry-run — print planned moves to the Output Channel |
+| **JL AL: Organize current file** | Organize the active editor's `.al` file |
+| **JL AL: Add namespace to current file** | Derive a namespace from the folder path and insert it |
+| **JL AL: Preview namespace organization** | Dry-run — print planned moves to the Output Channel |
 | **JL AL: Check namespace consistency** | Report which files are in the wrong folder |
 
 ## How it works
@@ -142,9 +142,9 @@ code --install-extension JakubLudwiczak.jl-al-namespace-organizer
 | Komenda | Opis |
 |---------|------|
 | **JL AL: Organize files** | Skanuj i organizuj wszystkie pliki `.al` w workspace |
-| **JL: Organize current AL file** | Organizuj aktywny plik `.al` z edytora |
-| **JL: Add namespace to current AL file** | Wyprowadz namespace ze sciezki folderu i wstaw go do pliku |
-| **JL: Preview AL namespace organization** | Podglad — wyswietl planowane przeniesienia w kanale wyjsciowym |
+| **JL AL: Organize current file** | Organizuj aktywny plik `.al` z edytora |
+| **JL AL: Add namespace to current file** | Wyprowadz namespace ze sciezki folderu i wstaw go do pliku |
+| **JL AL: Preview namespace organization** | Podglad — wyswietl planowane przeniesienia w kanale wyjsciowym |
 | **JL AL: Check namespace consistency** | Raportuj, ktore pliki sa w zlym folderze |
 
 ## Jak to dziala

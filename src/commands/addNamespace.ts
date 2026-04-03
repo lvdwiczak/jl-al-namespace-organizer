@@ -14,7 +14,7 @@ function buildInsertionText(namespace: string, lineAbove: string | undefined): s
 }
 
 /**
- * Command handler: JL: Add namespace to current AL file
+ * Command handler: JL AL: Add namespace to current file
  */
 export async function addNamespaceToCurrentFile(): Promise<void> {
   const editor = vscode.window.activeTextEditor;

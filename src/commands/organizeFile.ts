@@ -43,7 +43,7 @@ export async function organizeSingleFile(
 }
 
 /**
- * Command handler for "JL: Organize current AL file".
+ * Command handler for "JL AL: Organize current file".
  */
 export async function organizeCurrentFile(): Promise<void> {
   const editor = vscode.window.activeTextEditor;
