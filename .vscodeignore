@@ -1,0 +1,14 @@
+# Exclude everything by default
+**
+
+# Then include only what the VSIX needs
+!LICENSE
+!README.md
+!package.json
+!out/extension.js
+!out/config.js
+!out/outputChannel.js
+!out/codeActionProvider.js
+!out/commands/**/*.js
+!out/core/**/*.js
+!icon.png

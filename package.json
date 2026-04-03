@@ -1,0 +1,102 @@
+{
+  "name": "jl-al-namespace-organizer",
+  "displayName": "JL AL Namespace Organizer",
+  "description": "Organize Business Central AL files into folders based on namespace or object type.",
+  "version": "1.0.1",
+  "publisher": "JakubLudwiczak",
+  "author": {
+    "name": "Jakub Ludwiczak"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lvdwiczak/jl-al-namespace-organizer"
+  },
+  "keywords": [
+    "AL",
+    "Business Central",
+    "namespace",
+    "organizer",
+    "Dynamics 365"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "icon": "icon.png",
+  "categories": [
+    "Formatters",
+    "Other"
+  ],
+  "activationEvents": [
+    "workspaceContains:**/*.al"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "jlAlNamespaceOrganizer.organizeWorkspace",
+        "title": "JL AL: Organize files"
+      },
+      {
+        "command": "jlAlNamespaceOrganizer.previewOrganization",
+        "title": "JL: Preview AL namespace organization"
+      },
+      {
+        "command": "jlAlNamespaceOrganizer.organizeCurrentFile",
+        "title": "JL: Organize current AL file"
+      },
+      {
+        "command": "jlAlNamespaceOrganizer.addNamespace",
+        "title": "JL: Add namespace to current AL file"
+      },
+      {
+        "command": "jlAlNamespaceOrganizer.checkConsistency",
+        "title": "JL AL: Check namespace consistency"
+      }
+    ],
+    "configuration": {
+      "title": "JL AL Namespace Organizer",
+      "properties": {
+        "jlAlNamespaceOrganizer.baseFolder": {
+          "type": "string",
+          "default": "src",
+          "scope": "resource",
+          "description": "Base folder (relative to workspace root) where organized files are placed."
+        },
+        "jlAlNamespaceOrganizer.startFromSegment": {
+          "type": "number",
+          "default": 1,
+          "minimum": 1,
+          "scope": "resource",
+          "description": "1-based index of the namespace segment to start building the folder path from. E.g. 2 for 'A.B.C' yields 'B/C'."
+        },
+        "jlAlNamespaceOrganizer.autoOrganizeOnSave": {
+          "type": "boolean",
+          "default": false,
+          "scope": "resource",
+          "description": "Automatically organize .al files into namespace-based folders on save."
+        },
+        "jlAlNamespaceOrganizer.defaultNamespacePrefix": {
+          "type": "string",
+          "default": "",
+          "scope": "resource",
+          "description": "Namespace prefix prepended when generating a namespace from the folder path. E.g. 'Jakub.Ludwiczak' produces 'Jakub.Ludwiczak.Sales.Documents' for a file in src/Sales/Documents/."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "test": "npm run compile && mocha out/test/**/*.test.js"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "mocha": "^10.3.0",
+    "typescript": "^5.3.3"
+  }
+}
