@@ -2,7 +2,7 @@
   "name": "jl-al-namespace-organizer",
   "displayName": "JL AL Namespace Organizer",
   "description": "Organize Business Central AL files into folders based on namespace or object type.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "JakubLudwiczak",
   "author": {
     "name": "Jakub Ludwiczak"
